@@ -14,13 +14,13 @@
     <meta property="og:site_name" content="NAVER Maps API v3 바로가기">
     <meta property="og:title" content="NAVER Maps API v3">
     <meta property="og:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta property="og:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta property="og:url" content="https://navermaps.github.io/maps.js">
+    <meta property="og:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta property="og:url" content="https://navermaps.github.io/maps.js.ncp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NAVER Maps API v3">
     <meta name="twitter:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta name="twitter:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta name="twitter:url" content="https://navermaps.github.io/maps.js">
+    <meta name="twitter:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta name="twitter:url" content="https://navermaps.github.io/maps.js.ncp">
 
     <!--[if lt IE 9]>
     <style type="text/css">
@@ -269,7 +269,7 @@
                     <a href="modules.list.html" itemprop="mainEntityOfPage" class="dropdown-toggle dropdown-toggle-modules" data-toggle="dropdown">Modules<b class="caret"></b></a>
                     <ul class="dropdown-menu ">
                         
-                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
+                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-gl.html">gl</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
                     </ul>
                 </li>
                 
@@ -350,6 +350,12 @@
                         <li><a href="#" class="_cat" style="padding-left:10px" >Drawing</a></li>
                 
                         <li><a style="padding-left:20px;" href="tutorial-Drawing.html">Basics of Creating a Drawing Tool</a></li>
+                
+                        <li><a href="#" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-GL.html">Basics of Creating a GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-Style-Editor.html">Connecting a map with a style editor</a></li>
                 
                         
                     </ul>
@@ -547,6 +553,12 @@
                 
                         <li><a style="padding-left:20px;" href="tutorial-3-drawing-restore.example.html">Extracting and restoring overlay data</a></li>
                 
+                        <li><a href="tutorial-digest.example.html#GL" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-gl-simple.example.html">Creating the basic vector map</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-style-editor.example.html">Connecting a map with a style editor</a></li>
+                
                         
                     </ul>
                 </li>
@@ -638,16 +650,16 @@ You can use a comma (,) to load multiple submodules at once.</p>
 <blockquote>
 <p>The NAVER Maps API v3 supports both <code>http</code> and <code>https</code> protocols.</p>
 </blockquote>
-<pre class="prettyprint source lang-js"><code>&lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR_CLIENT_ID&amp;submodules=panorama&quot;>&lt;/script>
+<pre class="prettyprint source lang-js"><code>&lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=YOUR_CLIENT_ID&amp;submodules=panorama&quot;>&lt;/script>
 </code></pre>
 <p>Or</p>
-<pre class="prettyprint source lang-js"><code>&lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR_CLIENT_ID&amp;submodules=panorama,geocoder&quot;>&lt;/script>
+<pre class="prettyprint source lang-js"><code>&lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=YOUR_CLIENT_ID&amp;submodules=panorama,geocoder&quot;>&lt;/script>
 </code></pre>
 <h2>Load submodules asynchronously</h2>
 <p>If you load submodules and the NAVER Maps API v3 before the DOM is ready, you can use them immediately. Or you can load the NAVER Maps API v3 asynchronously after the HTML documents are all loaded, as shown below.</p>
 <pre class="prettyprint source lang-js"><code>var map = null;
 
-$.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR_CLIENT_ID&submodules=panorama&quot;, function() {
+$.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=YOUR_CLIENT_ID&submodules=panorama&quot;, function() {
     map = new naver.maps.Map('map-container');
 });
 </code></pre>
@@ -658,7 +670,7 @@ $.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR
 <pre class="prettyprint source lang-js"><code>var map = null,
     pano = null;
 
-$.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR_CLIENT_ID&submodules=panorama&quot;, function() {
+$.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=YOUR_CLIENT_ID&submodules=panorama&quot;, function() {
     naver.maps.onJSContentLoaded = function() {
         map = new naver.maps.Map('map-container');
         pano = new naver.maps.Panorama('pano', {
@@ -678,7 +690,7 @@ $.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR
 <p>You can also specify a <code>callback</code> parameter when the NAVER Maps API v3 is loaded. This callback function is also called once when all the JavaScript content of the submodule is loaded to the web browser.</p>
 <p>If both the <code>callback</code> parameter and the <code>onJSContentLoaded</code> event handler exist, call only the callback function specified by the <code>callback</code> parameter.</p>
 <pre class="prettyprint source lang-html"><code>&lt;body>
-    &lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR_CLIENT_ID&callback=initMap&quot;>&lt;/script>
+    &lt;script type=&quot;text/javascript&quot; src=&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=YOUR_CLIENT_ID&callback=initMap&quot;>&lt;/script>
     &lt;script type=&quot;text/javascript&quot;>
         var map = null;
 
@@ -730,7 +742,7 @@ $.getScript(&quot;https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=YOUR
     </span>
 
 <span class="jsdoc-message">
-    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.10</a>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.11</a>
     
     using the <a href="https://github.com/docstrap/docstrap">DocStrap template</a>.
 </span>

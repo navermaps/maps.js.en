@@ -14,13 +14,13 @@
     <meta property="og:site_name" content="NAVER Maps API v3 바로가기">
     <meta property="og:title" content="NAVER Maps API v3">
     <meta property="og:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta property="og:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta property="og:url" content="https://navermaps.github.io/maps.js">
+    <meta property="og:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta property="og:url" content="https://navermaps.github.io/maps.js.ncp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NAVER Maps API v3">
     <meta name="twitter:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta name="twitter:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta name="twitter:url" content="https://navermaps.github.io/maps.js">
+    <meta name="twitter:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta name="twitter:url" content="https://navermaps.github.io/maps.js.ncp">
 
     <!--[if lt IE 9]>
     <style type="text/css">
@@ -269,7 +269,7 @@
                     <a href="modules.list.html" itemprop="mainEntityOfPage" class="dropdown-toggle dropdown-toggle-modules" data-toggle="dropdown">Modules<b class="caret"></b></a>
                     <ul class="dropdown-menu ">
                         
-                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
+                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-gl.html">gl</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
                     </ul>
                 </li>
                 
@@ -350,6 +350,12 @@
                         <li><a href="#" class="_cat" style="padding-left:10px" >Drawing</a></li>
                 
                         <li><a style="padding-left:20px;" href="tutorial-Drawing.html">Basics of Creating a Drawing Tool</a></li>
+                
+                        <li><a href="#" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-GL.html">Basics of Creating a GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-Style-Editor.html">Connecting a map with a style editor</a></li>
                 
                         
                     </ul>
@@ -546,6 +552,12 @@
                         <li><a style="padding-left:20px;" href="tutorial-2-drawing-options.example.html">Using drawing tool options</a></li>
                 
                         <li><a style="padding-left:20px;" href="tutorial-3-drawing-restore.example.html">Extracting and restoring overlay data</a></li>
+                
+                        <li><a href="tutorial-digest.example.html#GL" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-gl-simple.example.html">Creating the basic vector map</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-style-editor.example.html">Connecting a map with a style editor</a></li>
                 
                         
                     </ul>
@@ -1523,7 +1535,7 @@
         
             
 <dt>
-    <h4 class="name" id="div"><span class="type-signature"></span>div(width, height)</h4>
+    <h4 class="name" id="div"><span class="type-signature"></span>div(size)</h4>
 
     
 </dt>
@@ -1531,7 +1543,7 @@
 
     
     <div class="description">
-        <p><code>Size</code> 객체의 너비와 높이를 지정한 수치로 나눕니다.</p>
+        <p><code>Size</code> 객체의 너비와 높이를 지정한 <code>Size</code> 객체의 너비와 높이로 나눕니다.</p>
     </div>
     
 
@@ -1566,7 +1578,7 @@
 
         <tr>
             
-                <td class="name"><code>width</code></td>
+                <td class="name"><code>size</code></td>
             
 
             <td class="type">
@@ -1574,8 +1586,15 @@
                 
 <span class="param-type">
     
-    <!-- <a href="global.html#number">number</a> -->
-    <a href="global.html#number">number</a>
+    <!-- <a href="naver.maps.Size.html">naver.maps.Size</a> -->
+    <a href="naver.maps.Size.html">naver.maps.Size</a>
+    </span>
+|
+
+<span class="param-type">
+    
+    <!-- <a href="global.html#SizeLiteral">SizeLiteral</a> -->
+    <a href="global.html#SizeLiteral">SizeLiteral</a>
     </span>
 
 
@@ -1587,35 +1606,7 @@
 
             
 
-            <td class="description last"><p>너비</p></td>
-        </tr>
-
-    
-
-        <tr>
-            
-                <td class="name"><code>height</code></td>
-            
-
-            <td class="type">
-            
-                
-<span class="param-type">
-    
-    <!-- <a href="global.html#number">number</a> -->
-    <a href="global.html#number">number</a>
-    </span>
-
-
-
-            
-            </td>
-
-            
-
-            
-
-            <td class="description last"><p>높이</p></td>
+            <td class="description last"><p>나눌 <code>Size</code> 객체</p></td>
         </tr>
 
     
@@ -1745,7 +1736,7 @@
         
             
 <dt>
-    <h4 class="name" id="div"><span class="type-signature"></span>div(size)</h4>
+    <h4 class="name" id="div"><span class="type-signature"></span>div(width, height)</h4>
 
     
 </dt>
@@ -1753,7 +1744,7 @@
 
     
     <div class="description">
-        <p><code>Size</code> 객체의 너비와 높이를 지정한 <code>Size</code> 객체의 너비와 높이로 나눕니다.</p>
+        <p><code>Size</code> 객체의 너비와 높이를 지정한 수치로 나눕니다.</p>
     </div>
     
 
@@ -1788,7 +1779,7 @@
 
         <tr>
             
-                <td class="name"><code>size</code></td>
+                <td class="name"><code>width</code></td>
             
 
             <td class="type">
@@ -1796,15 +1787,8 @@
                 
 <span class="param-type">
     
-    <!-- <a href="naver.maps.Size.html">naver.maps.Size</a> -->
-    <a href="naver.maps.Size.html">naver.maps.Size</a>
-    </span>
-|
-
-<span class="param-type">
-    
-    <!-- <a href="global.html#SizeLiteral">SizeLiteral</a> -->
-    <a href="global.html#SizeLiteral">SizeLiteral</a>
+    <!-- <a href="global.html#number">number</a> -->
+    <a href="global.html#number">number</a>
     </span>
 
 
@@ -1816,7 +1800,35 @@
 
             
 
-            <td class="description last"><p>나눌 <code>Size</code> 객체</p></td>
+            <td class="description last"><p>너비</p></td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>height</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#number">number</a> -->
+    <a href="global.html#number">number</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last"><p>높이</p></td>
         </tr>
 
     
@@ -2287,7 +2299,7 @@
         
             
 <dt>
-    <h4 class="name" id="mul"><span class="type-signature"></span>mul(width, height)</h4>
+    <h4 class="name" id="mul"><span class="type-signature"></span>mul(size)</h4>
 
     
 </dt>
@@ -2295,7 +2307,7 @@
 
     
     <div class="description">
-        <p><code>Size</code> 객체의 너비와 높이에 지정한 수치를 곱합니다.</p>
+        <p><code>Size</code> 객체의 너비와 높이에 지정한 <code>Size</code> 객체의 너비와 높이를 곱합니다.</p>
     </div>
     
 
@@ -2330,7 +2342,7 @@
 
         <tr>
             
-                <td class="name"><code>width</code></td>
+                <td class="name"><code>size</code></td>
             
 
             <td class="type">
@@ -2338,8 +2350,15 @@
                 
 <span class="param-type">
     
-    <!-- <a href="global.html#number">number</a> -->
-    <a href="global.html#number">number</a>
+    <!-- <a href="naver.maps.Size.html">naver.maps.Size</a> -->
+    <a href="naver.maps.Size.html">naver.maps.Size</a>
+    </span>
+|
+
+<span class="param-type">
+    
+    <!-- <a href="global.html#SizeLiteral">SizeLiteral</a> -->
+    <a href="global.html#SizeLiteral">SizeLiteral</a>
     </span>
 
 
@@ -2351,35 +2370,7 @@
 
             
 
-            <td class="description last"><p>너비</p></td>
-        </tr>
-
-    
-
-        <tr>
-            
-                <td class="name"><code>height</code></td>
-            
-
-            <td class="type">
-            
-                
-<span class="param-type">
-    
-    <!-- <a href="global.html#number">number</a> -->
-    <a href="global.html#number">number</a>
-    </span>
-
-
-
-            
-            </td>
-
-            
-
-            
-
-            <td class="description last"><p>높이</p></td>
+            <td class="description last"><p>곱할 <code>Size</code> 객체</p></td>
         </tr>
 
     
@@ -2509,7 +2500,7 @@
         
             
 <dt>
-    <h4 class="name" id="mul"><span class="type-signature"></span>mul(size)</h4>
+    <h4 class="name" id="mul"><span class="type-signature"></span>mul(width, height)</h4>
 
     
 </dt>
@@ -2517,7 +2508,7 @@
 
     
     <div class="description">
-        <p><code>Size</code> 객체의 너비와 높이에 지정한 <code>Size</code> 객체의 너비와 높이를 곱합니다.</p>
+        <p><code>Size</code> 객체의 너비와 높이에 지정한 수치를 곱합니다.</p>
     </div>
     
 
@@ -2552,7 +2543,7 @@
 
         <tr>
             
-                <td class="name"><code>size</code></td>
+                <td class="name"><code>width</code></td>
             
 
             <td class="type">
@@ -2560,15 +2551,8 @@
                 
 <span class="param-type">
     
-    <!-- <a href="naver.maps.Size.html">naver.maps.Size</a> -->
-    <a href="naver.maps.Size.html">naver.maps.Size</a>
-    </span>
-|
-
-<span class="param-type">
-    
-    <!-- <a href="global.html#SizeLiteral">SizeLiteral</a> -->
-    <a href="global.html#SizeLiteral">SizeLiteral</a>
+    <!-- <a href="global.html#number">number</a> -->
+    <a href="global.html#number">number</a>
     </span>
 
 
@@ -2580,7 +2564,35 @@
 
             
 
-            <td class="description last"><p>곱할 <code>Size</code> 객체</p></td>
+            <td class="description last"><p>너비</p></td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>height</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#number">number</a> -->
+    <a href="global.html#number">number</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last"><p>높이</p></td>
         </tr>
 
     
@@ -3467,7 +3479,7 @@ size.toString(); // &#x27;(w:1024,h:768)&#x27;</pre>
     </span>
 
 <span class="jsdoc-message">
-    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.10</a>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.11</a>
     
     using the <a href="https://github.com/docstrap/docstrap">DocStrap template</a>.
 </span>

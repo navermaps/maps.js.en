@@ -14,13 +14,13 @@
     <meta property="og:site_name" content="NAVER Maps API v3 바로가기">
     <meta property="og:title" content="NAVER Maps API v3">
     <meta property="og:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta property="og:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta property="og:url" content="https://navermaps.github.io/maps.js">
+    <meta property="og:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta property="og:url" content="https://navermaps.github.io/maps.js.ncp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NAVER Maps API v3">
     <meta name="twitter:description" content="NAVER Maps API v3로 여러분의 지도를 만들어 보세요. 유용한 기술문서와 다양한 예제 코드를 제공합니다.">
-    <meta name="twitter:image" content="https://navermaps.github.io/maps.js/docs/img/NAVERMaps.png">
-    <meta name="twitter:url" content="https://navermaps.github.io/maps.js">
+    <meta name="twitter:image" content="https://navermaps.github.io/maps.js.ncp/docs/img/NAVERMaps.png">
+    <meta name="twitter:url" content="https://navermaps.github.io/maps.js.ncp">
 
     <!--[if lt IE 9]>
     <style type="text/css">
@@ -269,7 +269,7 @@
                     <a href="modules.list.html" itemprop="mainEntityOfPage" class="dropdown-toggle dropdown-toggle-modules" data-toggle="dropdown">Modules<b class="caret"></b></a>
                     <ul class="dropdown-menu ">
                         
-                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
+                        <li><a href="module-drawing.html">drawing</a></li><li><a href="module-geocoder.html">geocoder</a></li><li><a href="module-gl.html">gl</a></li><li><a href="module-panorama.html">panorama</a></li><li><a href="module-visualization.html">visualization</a></li>
                     </ul>
                 </li>
                 
@@ -350,6 +350,12 @@
                         <li><a href="#" class="_cat" style="padding-left:10px" >Drawing</a></li>
                 
                         <li><a style="padding-left:20px;" href="tutorial-Drawing.html">Basics of Creating a Drawing Tool</a></li>
+                
+                        <li><a href="#" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-GL.html">Basics of Creating a GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-Style-Editor.html">Connecting a map with a style editor</a></li>
                 
                         
                     </ul>
@@ -546,6 +552,12 @@
                         <li><a style="padding-left:20px;" href="tutorial-2-drawing-options.example.html">Using drawing tool options</a></li>
                 
                         <li><a style="padding-left:20px;" href="tutorial-3-drawing-restore.example.html">Extracting and restoring overlay data</a></li>
+                
+                        <li><a href="tutorial-digest.example.html#GL" class="_cat" style="padding-left:10px" >GL</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-1-gl-simple.example.html">Creating the basic vector map</a></li>
+                
+                        <li><a style="padding-left:20px;" href="tutorial-2-style-editor.example.html">Connecting a map with a style editor</a></li>
                 
                         
                     </ul>
@@ -1000,6 +1012,172 @@
         <h3 class="subsection-title">Methods</h3>
 
         <dl>
+            
+<dt>
+    <h4 class="name" id="addOverlayPane"><span class="type-signature"></span>addOverlayPane(name, elementOrZIndex)</h4>
+
+    
+</dt>
+<dd>
+
+    
+    <div class="description">
+        <p>사용자 정의 창(pane)을 오버레이 창에 추가합니다.</p>
+    </div>
+    
+
+    
+
+    
+
+    
+    
+        <h5>Parameters</h5>
+        
+
+<table class="params table table-striped">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>name</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#string">string</a> -->
+    <a href="global.html#string">string</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last"><p>창의 이름</p></td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>elementOrZIndex</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#HTMLElement">HTMLElement</a> -->
+    <a href="global.html#HTMLElement">HTMLElement</a>
+    </span>
+|
+
+<span class="param-type">
+    
+    <!-- <a href="global.html#number">number</a> -->
+    <a href="global.html#number">number</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last"><p>창 HTML 요소 또는 zIndex값</p></td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    
+
+    
+<dl class="details">
+    
+
+	
+
+	
+
+	
+
+    
+
+    
+
+    
+
+    
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+</dl>
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+</dd>
+
+        
             
 <dt>
     <h4 class="name" id="addPane"><span class="type-signature"></span>addPane(name, elementOrZIndex)</h4>
@@ -3443,6 +3621,9 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
     
     <div class="description">
         <p>지정한 좌표와 줌 레벨을 사용하는 새로운 위치로 지도를 이동합니다. 이때, 이동 거리가 가깝다면 부드럽게 이동합니다.</p>
+<blockquote>
+<p>줌 레벨이 변경되면 <code>transitionOptions</code> 옵션은 적용되지 않고, 애니메이션 효과만 유지됩니다.</p>
+</blockquote>
     </div>
     
 
@@ -4013,6 +4194,9 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
     
     <div class="description">
         <p>지정한 좌표 경계를 포함하는 위치로 지도를 부드럽게 이동합니다.</p>
+<blockquote>
+<p>줌 레벨이 변경되면 <code>transitionOptions</code> 옵션은 적용되지 않고, 애니메이션 효과만 유지됩니다.</p>
+</blockquote>
     </div>
     
 
@@ -4386,6 +4570,137 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
     
         <li><a href="naver.maps.Map.html#event:idle">idle</a></li>
     </ul>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+</dd>
+
+        
+            
+<dt>
+    <h4 class="name" id="removeOverlayPane"><span class="type-signature"></span>removeOverlayPane(name)</h4>
+
+    
+</dt>
+<dd>
+
+    
+    <div class="description">
+        <p>지정한 창을 오버레이 창에서 제거합니다.</p>
+    </div>
+    
+
+    
+
+    
+
+    
+    
+        <h5>Parameters</h5>
+        
+
+<table class="params table table-striped">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>name</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#string">string</a> -->
+    <a href="global.html#string">string</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last"><p>창의 이름</p></td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    
+
+    
+<dl class="details">
+    
+
+	
+
+	
+
+	
+
+    
+
+    
+
+    
+
+    
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+</dl>
+
+
+    
+
     
 
     
@@ -5497,6 +5812,83 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
     
         <li><a href="naver.maps.Map.html#event:idle">idle</a></li>
     </ul>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+</dd>
+
+        
+            
+<dt>
+    <h4 class="name" id="stop"><span class="type-signature"></span>stop()</h4>
+
+    
+</dt>
+<dd>
+
+    
+    <div class="description">
+        <p>현재 진행 중인 애니메이션 효과를 중지합니다.</p>
+    </div>
+    
+
+    
+
+    
+
+    
+    
+
+    
+<dl class="details">
+    
+
+	
+
+	
+
+	
+
+    
+
+    
+
+    
+
+    
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+</dl>
+
+
+    
+
     
 
     
@@ -7290,6 +7682,72 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
             
 
             <td class="description last"><p>빈 타일 이미지 URL을 설정할 수 있는 옵션입니다. 기본값은 투명 gif 입니다.</p></td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>gl</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#boolean">boolean</a> -->
+    <a href="global.html#boolean">boolean</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+                <td class="default">
+                
+                    false
+                
+                </td>
+            
+
+            <td class="description last"><p>GL 서브 모듈 벡터맵을 활성화할 수 있는 옵션입니다. GL 서브 모듈을 반드시 로드해야 옵션이 적용됩니다.</p></td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>customStyleId</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">
+    
+    <!-- <a href="global.html#string">string</a> -->
+    <a href="global.html#string">string</a>
+    </span>
+
+
+
+            
+            </td>
+
+            
+
+            
+                <td class="default">
+                
+                </td>
+            
+
+            <td class="description last"><p>Style Editor에서 발행한 <code>My Style ID</code>입니다. GL 서브 모듈에서만 적용됩니다.</p></td>
         </tr>
 
     
@@ -12115,6 +12573,84 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
         
             
 <dt>
+    <h4 class="name" id="event:zoom">zoom</h4>
+
+    
+</dt>
+<dd>
+
+    
+    <div class="description">
+        <p>GL 서브 모듈 사용 시 지도 줌 레벨이 변경되면 이벤트가 발생합니다.<br>
+실수 줌 레벨이 변경될 때마다 빈번하게 발생하므로 사용 시 주의가 필요합니다.</p>
+    </div>
+    
+
+    
+
+    
+
+    
+    
+
+    
+<dl class="details">
+    
+
+	
+
+	
+
+	
+
+    
+
+    
+
+    
+
+    
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+</dl>
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+</dd>
+
+        
+            
+<dt>
     <h4 class="name" id="event:zoom_changed">zoom_changed</h4>
 
     
@@ -12443,7 +12979,7 @@ left 값이 10이면 왼쪽 여백이 5px 증가합니다. (센터 좌표가 왼
     </span>
 
 <span class="jsdoc-message">
-    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.10</a>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.11</a>
     
     using the <a href="https://github.com/docstrap/docstrap">DocStrap template</a>.
 </span>
